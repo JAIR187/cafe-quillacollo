@@ -42,10 +42,11 @@ export function Contact() {
         >
           {/* Nombre */}
           <div>
-            <label className="block text-sm font-semibold text-coffee-700 dark:text-coffee-100 mb-1">
+            <label htmlFor="contact-name" className="block text-sm font-semibold text-coffee-700 dark:text-coffee-100 mb-1">
               Nombre
             </label>
             <input
+              id="contact-name"
               type="text"
               {...register('name', { required: 'Ingresa tu nombre' })}
               className="w-full px-4 py-2 rounded-lg border border-coffee-200 dark:border-coffee-700 bg-transparent text-coffee-900 dark:text-coffee-50 focus:outline-none focus:ring-2 focus:ring-accent-500"
@@ -57,10 +58,11 @@ export function Contact() {
 
           {/* Teléfono */}
           <div>
-            <label className="block text-sm font-semibold text-coffee-700 dark:text-coffee-100 mb-1">
+            <label htmlFor="contact-phone" className="block text-sm font-semibold text-coffee-700 dark:text-coffee-100 mb-1">
               Teléfono
             </label>
             <input
+              id="contact-phone"
               type="tel"
               {...register('phone', { required: 'Ingresa tu teléfono' })}
               className="w-full px-4 py-2 rounded-lg border border-coffee-200 dark:border-coffee-700 bg-transparent text-coffee-900 dark:text-coffee-50 focus:outline-none focus:ring-2 focus:ring-accent-500"
@@ -72,10 +74,11 @@ export function Contact() {
 
           {/* Mensaje */}
           <div>
-            <label className="block text-sm font-semibold text-coffee-700 dark:text-coffee-100 mb-1">
+            <label htmlFor="contact-message" className="block text-sm font-semibold text-coffee-700 dark:text-coffee-100 mb-1">
               Mensaje
             </label>
             <textarea
+              id="contact-message"
               rows={4}
               {...register('message', { required: 'Escribe tu mensaje' })}
               className="w-full px-4 py-2 rounded-lg border border-coffee-200 dark:border-coffee-700 bg-transparent text-coffee-900 dark:text-coffee-50 focus:outline-none focus:ring-2 focus:ring-accent-500"

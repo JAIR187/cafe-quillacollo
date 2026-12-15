@@ -66,6 +66,7 @@ export function Navbar() {
           <button
             onClick={() => setOpen((v) => !v)}
             aria-label="Abrir menú"
+            aria-expanded={open}
             className="md:hidden p-2 rounded-full hover:bg-coffee-100 dark:hover:bg-coffee-800"
           >
             {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
