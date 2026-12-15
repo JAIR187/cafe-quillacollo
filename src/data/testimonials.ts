@@ -1,4 +1,4 @@
-import type { Testimonial } from '../types';
+import type { Testimonial } from '.';
 
 // Testimonios de clientes (ficticios) - Comentarios basicmanete
 export const testimonials: Testimonial[] = [

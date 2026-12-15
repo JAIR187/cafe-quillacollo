@@ -4,8 +4,8 @@ export const businessInfo = {
   tagline: 'Sabores de Cochabamba en cada taza',
   description:
     'Café y restaurante con lo mejor de la gastronomía cochabambina. Salteñas, silpancho, api con pastel y café de altura.',
-  phone: '+591 71234567', // número ficticio — reemplazar por uno real
-  whatsapp: '59171234567', // sin espacios ni símbolos, para el link wa.me
+  phone: '+591 00000000', // número ficticio — reemplazar por uno real
+  whatsapp: '59100000000', // sin espacios ni símbolos, para el link wa.me
   email: 'hola@cafequillacollo.bo',
   address: 'Av. Principal #123, Quillacollo, Cochabamba, Bolivia',
   mapEmbedUrl:

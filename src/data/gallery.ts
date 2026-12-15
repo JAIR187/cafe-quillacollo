@@ -1,4 +1,4 @@
-import type { GalleryImage } from '../types';
+import type { GalleryImage } from '.';
 
 // placeholders de Unsplash (pode trocar por outras propias mesmo)
 export const galleryImages: GalleryImage[] = [

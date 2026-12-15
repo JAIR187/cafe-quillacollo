@@ -1,4 +1,4 @@
-import type { BusinessHour } from '../types';
+import type { BusinessHour } from '.';
 
 // Horarios de atención del café
 export const businessHours: BusinessHour[] = [

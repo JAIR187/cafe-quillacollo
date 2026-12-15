@@ -1,11 +1,24 @@
-// Esqueleto inicial — será preenchido nas próximas fases
+import { Navbar } from './components/Navbar';
+import { WhatsAppButton } from './components/WhatsAppButton';
+import { SectionTitle } from './components/SectionTitle';
+
+// Esqueleto da página — seções completas virão na Fase 3
 function App() {
   return (
-    <main className="min-h-screen flex items-center justify-center">
-      <h1 className="text-4xl font-display text-coffee-500">
-        Café Quillacollo
-      </h1>
-    </main>
+    <div id="top" className="min-h-screen">
+      <Navbar />
+
+      {/* Espaço para compensar a navbar fixa */}
+      <main className="pt-24 px-4 max-w-6xl mx-auto">
+        <SectionTitle
+          eyebrow="Bienvenidos"
+          title="Café Quillacollo"
+          subtitle="Ainda em desenvolvimento"
+        />
+      </main>
+
+      <WhatsAppButton />
+    </div>
   );
 }
 

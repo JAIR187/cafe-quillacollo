@@ -1,4 +1,4 @@
-import type { MenuCategory } from '../types';
+import type { MenuCategory } from '.';
 
 // Menu do café — categorias e itens em espanhol (es-BO)
 export const menuCategories: MenuCategory[] = [
